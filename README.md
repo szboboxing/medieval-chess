@@ -2,6 +2,8 @@
 
 King's Gambit —— 3D 国际象棋游戏（heizicao 汉化版）的 **飞牛 NAS（fnOS）Docker Compose 部署配置**。
 
+![King's Gambit 封面](images/01-cover.jpg)
+
 纯前端 Web 游戏，容器内监听 80 端口，无需挂载数据卷、无需配置环境变量。
 
 ## 部署（飞牛 NAS）
@@ -30,6 +32,18 @@ services:
 ## 玩法
 
 支持人机对战、双人对战、AI 对决，三种文明阵营、七种战场地图，可选难度与计时。3D 战斗动画较吃 GPU，卡顿可在设置里降低特效。
+
+**3D 对战画面**
+
+![3D 对战画面](images/02-battle.jpg)
+
+**俯视棋盘视角**（右上角工具栏可切换视角）
+
+![俯视棋盘视角](images/03-topview.jpg)
+
+**视角选择菜单**（可切换象棋 / 俯瞰 / 引擎 / 电影 / 战术 2D 等视角）
+
+![视角选择菜单](images/04-view-menu.jpg)
 
 ## 镜像
 
