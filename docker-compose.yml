@@ -1,0 +1,21 @@
+# ============================================================
+# medieval-chess（King's Gambit 3D 国际象棋，heizicao 汉化版）
+# 用途：飞牛 NAS（fnOS）Docker Compose 部署
+# 镜像：heizicao/medieval-chess:latest
+# ============================================================
+#
+# 部署方式：飞牛 NAS → Docker → 项目 → 新建项目 → 粘贴本文件内容 → 应用
+# 访问地址：http://飞牛NAS的IP:8080
+# 说明：纯前端 Web 游戏，无存档数据，无需挂载 volume / 环境变量
+#
+# ============================================================
+
+services:
+  medieval-chess:
+    container_name: medieval-chess
+    image: heizicao/medieval-chess:latest
+    ports:
+      # 左侧 8080 是 NAS 宿主端口，右侧 80 是容器内端口（固定不要改）
+      # 若 8080 被占用（如 qBittorrent），把左侧改成 8081 等空闲端口
+      - "8080:80"
+    restart: always
