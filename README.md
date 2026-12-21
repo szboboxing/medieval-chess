@@ -7,8 +7,20 @@ King's Gambit —— 3D 国际象棋游戏（heizicao 汉化版）的 **飞牛 N
 ## 部署（飞牛 NAS）
 
 1. 飞牛 NAS → **Docker** → **项目** → **新建项目**
-2. 粘贴 `docker-compose.yml` 内容 → 检查变更 → 应用
+2. 粘贴下面的 Compose 代码 → 检查变更 → 应用
 3. 浏览器访问 `http://飞牛NAS的IP:8080`
+
+Compose 代码（飞牛部署直接复制）：
+
+```yaml
+services:
+  medieval-chess:
+    container_name: medieval-chess
+    image: heizicao/medieval-chess:latest
+    ports:
+      - "8080:80"
+    restart: always
+```
 
 ## 端口说明
 
